@@ -1,0 +1,42 @@
+# Hi, I'm Dana Yaseen 👋
+
+**Flutter & Web Developer** · Computer Science graduate from the Arab American University, Jenin 🇵🇸
+
+I build cross-platform mobile apps with **Flutter** and full-stack web apps with **Next.js, TypeScript and Supabase**. I've also worked on **AI** projects like recommendation systems and adaptive learning. I like turning real business problems into clean, usable products.
+
+- 📱 400-hour Flutter training at **Binx** (Provider, Repository pattern, Dio, REST APIs)
+- 🌐 Building real client systems: a dental clinic, an insurance office and online stores
+- 🤖 Interested in AI, machine learning and recommendation systems
+- 📫 Reach me: d.yasin5@student.aaup.edu
+
+---
+
+## 🛠️ Tech Stack
+
+- **Mobile:** Flutter · Dart · Provider · Dio · Hive · Firebase
+- **Web:** Next.js · React · TypeScript · Supabase · PostgreSQL · HTML · CSS · JavaScript · WordPress · WooCommerce
+- **AI & Data:** Python · PyTorch · Pandas · NumPy · RecBole
+- **Languages:** Dart · TypeScript · JavaScript · Python · C++ · Java · C#
+- **Tools:** Git · GitHub · VS Code · Android Studio · Figma
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| **Dr. Nibal Mahasneh Dental Clinic** | Website and management system for a two-branch dental clinic, with online booking and an admin dashboard | Next.js · TypeScript · Supabase |
+| **Al-Wafaa Insurance Office** | Office management system: clients, vehicles, policies, licenses, payments, WhatsApp renewal reminders and a client portal | Next.js · TypeScript · Supabase |
+| **[Ahmad Electrical Supplies](https://ahmadelectrical.netlify.app)** | Arabic (RTL) online store for industrial electrical tools and solar supplies, with an admin dashboard | Next.js · TypeScript · Supabase |
+| **[MAVE – Bags & Beauty](https://github.com/dana-mariam/mavestore)** | Online store with a custom theme, shekel pricing and cash-on-delivery checkout | WordPress · WooCommerce · PHP |
+| **Triply** | AI-powered trip planner that generates personalized itineraries | Flutter · ASP.NET Core · Gemini API |
+| **[Cat Cafe](https://github.com/dana-mariam/catcafe)** | Cat adoption app with an online shop for coffee and mugs | Flutter · Firebase |
+| **[News App](https://github.com/dana-mariam/flutter_news)** | News app that fetches the latest headlines from a news API | Flutter · Provider · Dio · Hive |
+| **[Tasky](https://github.com/dana-mariam/tasky_flutter)** | Task manager app with priorities and themes | Flutter · Provider |
+
+---
+
+## 📊 GitHub Stats
+
+![Dana's GitHub stats](https://github-readme-stats.vercel.app/api?username=dana-mariam&show_icons=true&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dana-mariam&layout=compact&hide_border=true)
