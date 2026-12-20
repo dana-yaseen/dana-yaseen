@@ -29,7 +29,7 @@ I build cross-platform mobile apps with **Flutter** and full-stack web apps with
 | **[Al-Wafaa Insurance Office](https://github.com/heba-dev-debug/Al-Wafaa-Insurance-Office)** | Office management system: clients, vehicles, policies, licenses, payments, WhatsApp renewal reminders and a client portal | Next.js · TypeScript · Supabase |
 | **[MajorMind](https://github.com/hdraghmeh/MajorMaind)** 🤖 | AI academic advisor that recommends university majors for Tawjihi students from their interests and learning styles | TypeScript · AI |
 | **[Triply](https://github.com/adam-alAj/Triply)** 🤖 | AI-powered trip planner that generates personalized itineraries | Flutter · ASP.NET Core · Gemini API |
-| **Mobile Recommendation System** 🤖 | Recommends phones to shoppers from customer reviews and ratings | Python · RecBole (ItemKNN) · Flask |
+| **[Mobile Recommendation System](https://github.com/dana-mariam/mobile-recommendation-system)** 🤖 | Recommends phones to shoppers from customer reviews and ratings | Python · RecBole (ItemKNN) · Flask |
 | **Adaptive Assessment System** 🤖 | Picks each student's next question and adjusts difficulty from their answers | Python · PyTorch · GRU4Rec · Flask |
 | **[Ahmad Electrical Supplies](https://ahmadelectrical.netlify.app)** | Arabic (RTL) online store for industrial electrical tools and solar supplies, with an admin dashboard | Next.js · TypeScript · Supabase |
 | **[MAVE – Bags & Beauty](https://github.com/dana-mariam/mavestore)** | Online store with a custom theme, shekel pricing and cash-on-delivery checkout | WordPress · WooCommerce · PHP |
