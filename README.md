@@ -31,15 +31,11 @@ I build cross-platform mobile apps with **Flutter** and full-stack web apps with
 | **[Triply](https://github.com/adam-alAj/Triply)** 🤖 | AI-powered trip planner that generates personalized itineraries | Flutter · ASP.NET Core · Gemini API |
 | **[Mobile Recommendation System](https://github.com/dana-yaseen/mobile-recommendation-system)** 🤖 | Recommends phones to shoppers from customer reviews and ratings | Python · RecBole (ItemKNN) · Flask |
 | **[Adaptive Assessment System](https://github.com/dana-yaseen/adaptive-assessment-system)** 🤖 | Picks each student's next question and adjusts difficulty from their answers | Python · PyTorch · GRU4Rec · Flask |
-| **[Ahmad Electrical Supplies](https://ahmadelectrical.netlify.app)** | Arabic (RTL) online store for industrial electrical tools and solar supplies, with an admin dashboard | Next.js · TypeScript · Supabase |
+| **Ahmad Electrical Supplies** | Arabic (RTL) online store for industrial electrical tools and solar supplies, with an admin dashboard | Next.js · TypeScript · Supabase |
 | **[MAVE – Bags & Beauty](https://github.com/dana-yaseen/mavestore)** | Online store with a custom theme, shekel pricing and cash-on-delivery checkout | WordPress · WooCommerce · PHP |
 | **[Cat Cafe](https://github.com/dana-yaseen/catcafe)** | Cat adoption app with an online shop for coffee and mugs | Flutter · Firebase |
 | **[News App](https://github.com/dana-yaseen/flutter_news)** | News app that fetches the latest headlines from a news API | Flutter · Provider · Dio · Hive |
 | **[Tasky](https://github.com/dana-yaseen/tasky_flutter)** | Task manager app with priorities and themes | Flutter · Provider |
-
-### 🌐 Live demos
-
-[Dental clinic website](https://nabel-mohasneh-dental.lovable.app) · [Ahmad Electrical Supplies](https://ahmadelectrical.netlify.app) · [MAVE storefront preview](https://dana-yaseen.github.io/mave-preview/) · [Restaurant website](https://dana-yaseen.github.io/restaurant-website/) · [LaslesVPN landing page](https://dana-yaseen.github.io/lasles-vpn-landing/) · [Personal webpage](https://dana-yaseen.github.io/personal-webpage/)
 
 ---
 
