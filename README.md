@@ -39,7 +39,7 @@ I build cross-platform mobile apps with **Flutter** and full-stack web apps with
 
 ### 🌐 Live demos
 
-[Ahmad Electrical Supplies](https://ahmadelectrical.netlify.app) · [MAVE storefront preview](https://dana-yaseen.github.io/mave-preview/) · [Restaurant website](https://dana-yaseen.github.io/restaurant-website/) · [LaslesVPN landing page](https://dana-yaseen.github.io/lasles-vpn-landing/) · [Personal webpage](https://dana-yaseen.github.io/personal-webpage/)
+[Dental clinic website](https://nabel-mohasneh-dental.lovable.app) · [Ahmad Electrical Supplies](https://ahmadelectrical.netlify.app) · [MAVE storefront preview](https://dana-yaseen.github.io/mave-preview/) · [Restaurant website](https://dana-yaseen.github.io/restaurant-website/) · [LaslesVPN landing page](https://dana-yaseen.github.io/lasles-vpn-landing/) · [Personal webpage](https://dana-yaseen.github.io/personal-webpage/)
 
 ---
 
