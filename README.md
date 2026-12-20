@@ -25,11 +25,14 @@ I build cross-platform mobile apps with **Flutter** and full-stack web apps with
 
 | Project | What it is | Tech |
 |---|---|---|
-| **Dr. Nibal Mahasneh Dental Clinic** | Website and management system for a two-branch dental clinic, with online booking and an admin dashboard | Next.js · TypeScript · Supabase |
-| **Al-Wafaa Insurance Office** | Office management system: clients, vehicles, policies, licenses, payments, WhatsApp renewal reminders and a client portal | Next.js · TypeScript · Supabase |
+| **[Dr. Nibal Mahasneh Dental Clinic](https://github.com/heba-dev-debug/nibal-clinic)** | Website and management system for a two-branch dental clinic, with online booking and an admin dashboard | Next.js · TypeScript · Supabase |
+| **[Al-Wafaa Insurance Office](https://github.com/heba-dev-debug/Al-Wafaa-Insurance-Office)** | Office management system: clients, vehicles, policies, licenses, payments, WhatsApp renewal reminders and a client portal | Next.js · TypeScript · Supabase |
+| **[MajorMind](https://github.com/hdraghmeh/MajorMaind)** 🤖 | AI academic advisor that recommends university majors for Tawjihi students from their interests and learning styles | TypeScript · AI |
+| **[Triply](https://github.com/adam-alAj/Triply)** 🤖 | AI-powered trip planner that generates personalized itineraries | Flutter · ASP.NET Core · Gemini API |
+| **Mobile Recommendation System** 🤖 | Recommends phones to shoppers from customer reviews and ratings | Python · RecBole (ItemKNN) · Flask |
+| **Adaptive Assessment System** 🤖 | Picks each student's next question and adjusts difficulty from their answers | Python · PyTorch · GRU4Rec · Flask |
 | **[Ahmad Electrical Supplies](https://ahmadelectrical.netlify.app)** | Arabic (RTL) online store for industrial electrical tools and solar supplies, with an admin dashboard | Next.js · TypeScript · Supabase |
 | **[MAVE – Bags & Beauty](https://github.com/dana-mariam/mavestore)** | Online store with a custom theme, shekel pricing and cash-on-delivery checkout | WordPress · WooCommerce · PHP |
-| **Triply** | AI-powered trip planner that generates personalized itineraries | Flutter · ASP.NET Core · Gemini API |
 | **[Cat Cafe](https://github.com/dana-mariam/catcafe)** | Cat adoption app with an online shop for coffee and mugs | Flutter · Firebase |
 | **[News App](https://github.com/dana-mariam/flutter_news)** | News app that fetches the latest headlines from a news API | Flutter · Provider · Dio · Hive |
 | **[Tasky](https://github.com/dana-mariam/tasky_flutter)** | Task manager app with priorities and themes | Flutter · Provider |
