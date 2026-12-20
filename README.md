@@ -7,7 +7,7 @@ I build cross-platform mobile apps with **Flutter** and full-stack web apps with
 - 📱 400-hour Flutter training at **Binx** (Provider, Repository pattern, Dio, REST APIs)
 - 🌐 Building real client systems: a dental clinic, an insurance office and online stores
 - 🤖 Interested in AI, machine learning and recommendation systems
-- 📫 Reach me: d.yasin5@student.aaup.edu
+- 📫 Reach me: danayasin16@gmail.com
 
 ---
 
